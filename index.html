@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noir — Time, Considered</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="logo">NOIR</div>
+    <div class="nav-links">
+      <a href="#collections">Collections</a>
+      <a href="#craft">Craftsmanship</a>
+      <a href="#heritage">Heritage</a>
+      <a href="#contact">Enquire</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="watch-mark" aria-hidden="true">
+    <svg viewBox="0 0 200 200" class="watch-svg">
+      <circle cx="100" cy="100" r="94" class="watch-bezel"/>
+      <circle cx="100" cy="100" r="80" class="watch-face"/>
+      <g class="watch-markers"></g>
+      <line x1="100" y1="100" x2="100" y2="52" class="watch-hand-hour"/>
+      <line x1="100" y1="100" x2="132" y2="100" class="watch-hand-min"/>
+      <line x1="100" y1="100" x2="100" y2="38" class="watch-hand-sec"/>
+      <circle cx="100" cy="100" r="4" class="watch-pivot"/>
+    </svg>
+  </div>
+  <div class="hero-content">
+    <p class="eyebrow">Est. Precision</p>
+    <h1>Time,<br>Considered.</h1>
+    <p class="hero-sub">Each Noir timepiece is assembled by hand, regulated to the second, and built to outlast the moment it was bought for.</p>
+    <a href="#collections" class="btn-gold">View the Collection</a>
+  </div>
+  <div class="scroll-cue">
+    <span></span>
+    <p>Scroll</p>
+  </div>
+</section>
+
+<!-- COLLECTIONS -->
+<section class="collections" id="collections">
+  <div class="section-head">
+    <p class="eyebrow">The Collection</p>
+    <h2>Three Movements.<br>One Philosophy.</h2>
+  </div>
+
+  <div class="collection-grid">
+    <article class="watch-card">
+      <div class="watch-card-face">
+        <svg viewBox="0 0 200 200" class="watch-svg-card">
+          <circle cx="100" cy="100" r="94" class="watch-bezel"/>
+          <circle cx="100" cy="100" r="80" class="watch-face"/>
+          <g class="watch-markers"></g>
+          <line x1="100" y1="100" x2="100" y2="58" class="watch-hand-hour"/>
+          <line x1="100" y1="100" x2="128" y2="100" class="watch-hand-min"/>
+        </svg>
+      </div>
+      <h3>The Meridian</h3>
+      <p class="watch-meta">Automatic · 41mm · Steel &amp; Gold</p>
+      <p class="watch-desc">A field watch reimagined for the boardroom. Built for the traveler who reads two time zones before breakfast.</p>
+      <p class="watch-price">₹ 4,85,000</p>
+    </article>
+
+    <article class="watch-card featured">
+      <div class="watch-card-face">
+        <svg viewBox="0 0 200 200" class="watch-svg-card">
+          <circle cx="100" cy="100" r="94" class="watch-bezel"/>
+          <circle cx="100" cy="100" r="80" class="watch-face"/>
+          <g class="watch-markers"></g>
+          <line x1="100" y1="100" x2="100" y2="55" class="watch-hand-hour"/>
+          <line x1="100" y1="100" x2="130" y2="100" class="watch-hand-min"/>
+        </svg>
+      </div>
+      <h3>The Sovereign</h3>
+      <p class="watch-meta">Manual Wind · 39mm · 18k Gold</p>
+      <p class="watch-desc">Our signature reference. A hand-finished movement visible through sapphire, for those who never ask the time twice.</p>
+      <p class="watch-price">₹ 12,40,000</p>
+    </article>
+
+    <article class="watch-card">
+      <div class="watch-card-face">
+        <svg viewBox="0 0 200 200" class="watch-svg-card">
+          <circle cx="100" cy="100" r="94" class="watch-bezel"/>
+          <circle cx="100" cy="100" r="80" class="watch-face"/>
+          <g class="watch-markers"></g>
+          <line x1="100" y1="100" x2="100" y2="60" class="watch-hand-hour"/>
+          <line x1="100" y1="100" x2="126" y2="100" class="watch-hand-min"/>
+        </svg>
+      </div>
+      <h3>The Vantage</h3>
+      <p class="watch-meta">Automatic · 42mm · Titanium</p>
+      <p class="watch-desc">Engineered for pressure — 300m water resistance wrapped in a case that weighs almost nothing on the wrist.</p>
+      <p class="watch-price">₹ 3,65,000</p>
+    </article>
+  </div>
+</section>
+
+<!-- CRAFTSMANSHIP -->
+<section class="craft" id="craft">
+  <div class="craft-inner">
+    <div class="craft-text">
+      <p class="eyebrow">Craftsmanship</p>
+      <h2>Every part earns<br>its place.</h2>
+      <p class="craft-copy">A Noir movement passes through the hands of a single watchmaker from first assembly to final regulation. Two hundred and eleven components, each inspected under magnification, before a case is ever closed.</p>
+      <div class="craft-stats">
+        <div class="stat">
+          <p class="stat-num">211</p>
+          <p class="stat-label">Components per movement</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">40h</p>
+          <p class="stat-label">Hand assembly time</p>
+        </div>
+        <div class="stat">
+          <p class="stat-num">±2s</p>
+          <p class="stat-label">Daily accuracy, regulated</p>
+        </div>
+      </div>
+    </div>
+    <div class="craft-visual" id="craft-visual">
+      <canvas id="watch3d-canvas"></canvas>
+      <p class="craft-visual-hint">Scroll to assemble · Drag to rotate</p>
+    </div>
+  </div>
+</section>
+
+<!-- HERITAGE -->
+<section class="heritage" id="heritage">
+  <p class="eyebrow">Since 2019</p>
+  <h2>Built quietly.<br>Worn deliberately.</h2>
+  <p class="heritage-copy">Noir was founded on a simple premise — that a watch should be judged by what's inside the case, not the size of the name printed on the dial. We remain independent, small, and unhurried.</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="contact-text">
+      <p class="eyebrow">Private Enquiry</p>
+      <h2>Request an<br>appointment.</h2>
+      <p class="contact-copy">Our timepieces are available by private viewing only, at our atelier or by arrangement. Leave your details and a specialist will reach you within one business day.</p>
+    </div>
+    <form class="contact-form" id="enquiry-form">
+      <label for="c-name">Full Name</label>
+      <input type="text" id="c-name" required placeholder="Your name">
+
+      <label for="c-email">Email</label>
+      <input type="email" id="c-email" required placeholder="you@email.com">
+
+      <label for="c-watch">Interested In</label>
+      <select id="c-watch">
+        <option>The Meridian</option>
+        <option>The Sovereign</option>
+        <option>The Vantage</option>
+        <option>Not sure yet</option>
+      </select>
+
+      <label for="c-message">Message (optional)</label>
+      <textarea id="c-message" placeholder="Anything you'd like us to know"></textarea>
+
+      <button type="submit" class="btn-gold" id="submit-btn">Request Appointment</button>
+      <p class="form-status" id="form-status"></p>
+      <p class="backend-note">Requires the Noir backend running locally (see setup guide)</p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="logo">NOIR</div>
+    <p>&copy; 2026 Noir Timepieces. Handmade in small numbers.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="watch3d.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
